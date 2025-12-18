@@ -1,0 +1,15 @@
+import React from "react";
+import { BaseWalletConnectButton } from "./BaseWalletConnectButton";
+import type { ButtonProps } from "./Button";
+
+const LABELS = {
+  connecting: "Connecting ...",
+  signing: "Signing ...",
+  connected: "Connected",
+  "has-wallet": "Connect Wallet",
+  "no-wallet": "Connect Wallet",
+} as const;
+
+export function WalletConnectButton(props: ButtonProps) {
+  return <BaseWalletConnectButton {...props} labels={LABELS} />;
+}

@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1721961723934,
+      "tag": "0000_freezing_joystick",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1722414478238,
+      "tag": "0001_heavy_luke_cage",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1722414630340,
+      "tag": "0002_wet_spencer_smythe",
+      "breakpoints": true
+    }
+  ]
+}

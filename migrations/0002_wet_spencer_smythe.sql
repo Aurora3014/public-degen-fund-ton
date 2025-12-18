@@ -1,0 +1,1 @@
+ALTER TABLE "trades" ALTER COLUMN "id" SET DATA TYPE bigserial;
